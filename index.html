@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Boa noite de Natal</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z' fill='%23ff4fa3'/%3E%3C/svg%3E">
+<link href="https://fonts.googleapis.com/css2?family=Mountains+of+Christmas:wght@700&family=Fraunces:ital,wght@0,400;1,300&family=Caveat:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <linearGradient id="gd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff4b0"/><stop offset=".5" stop-color="#f2b92e"/><stop offset="1" stop-color="#b8780f"/></linearGradient>
+  <linearGradient id="gr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff6b7a"/><stop offset=".6" stop-color="#d11d37"/><stop offset="1" stop-color="#8f0f24"/></linearGradient>
+  <linearGradient id="gr2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff8a95"/><stop offset="1" stop-color="#d11d37"/></linearGradient>
+  <linearGradient id="vv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c22a57"/><stop offset="1" stop-color="#6e1230"/></linearGradient>
+</defs></svg>
+<canvas id="bg"></canvas>
+<div class="aurora"><i></i><i></i></div>
+<div id="twinkles"></div>
+<main>
+  <header>
+    <div class="kick"><i></i>Natal<i></i></div>
+    <h1>Boa noite</h1>
+    <p class="sub">Ajude o Grinch a pular de coração em coração até a estrela.</p>
+  </header>
+  <div id="stage"></div>
+  <div class="dots" id="dots" aria-label="Progresso"></div>
+  <button id="jump" class="jump"><span>Pular</span></button>
+</main>
+
+<div id="flash"></div>
+<div id="banner"><b>Feliz Natal</b><small>você conseguiu, totosa</small></div>
+
+<div id="gift" class="ov" role="dialog" aria-label="Presente">
+  <div class="rays"></div>
+  <div class="gwrap">
+    <button id="gbox" class="gbox" aria-label="Abrir presente">
+      <i class="sp s1"></i><i class="sp s2"></i><i class="sp s3"></i><i class="sp s4"></i>
+      <svg viewBox="0 0 200 215" class="gsvg">
+        <ellipse cx="100" cy="205" rx="74" ry="8" fill="rgba(0,0,0,.4)"/>
+        <rect x="30" y="102" width="140" height="98" rx="9" fill="url(#gr)"/>
+        <rect x="30" y="102" width="30" height="98" rx="9" fill="#000" opacity=".12"/>
+        <rect x="90" y="102" width="20" height="98" fill="url(#gd)"/>
+        <rect x="36" y="108" width="10" height="84" rx="5" fill="#fff" opacity=".18"/>
+        <g class="lid"><rect x="20" y="72" width="160" height="38" rx="9" fill="url(#gr2)"/><rect x="20" y="100" width="160" height="10" rx="5" fill="#000" opacity=".15"/><rect x="90" y="72" width="20" height="38" fill="url(#gd)"/><rect x="28" y="77" width="30" height="6" rx="3" fill="#fff" opacity=".35"/>
+          <path d="M100 72C64 22 28 50 66 68c14 7 26 4 34 4z" fill="url(#gd)" stroke="#a8680c" stroke-width="2"/>
+          <path d="M100 72c36-50 72-22 34-4-14 7-26 4-34 4z" fill="url(#gd)" stroke="#a8680c" stroke-width="2"/>
+          <path d="M78 52c8-8 16-6 20 8M122 52c-8-8-16-6-20 8" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="3" stroke-linecap="round"/>
+          <path d="M96 76l-14 26 14-4zM104 76l14 26-14-4z" fill="url(#gd)" stroke="#a8680c" stroke-width="1.5"/>
+          <circle cx="100" cy="70" r="10" fill="url(#gd)" stroke="#a8680c" stroke-width="2"/></g>
+      </svg>
+    </button>
+    <p id="gtxt" class="gtxt">Um presente para você<small>toque para abrir</small></p>
+    <div id="items" class="items">
+      <button id="bLetter" class="item" aria-label="Abrir cartinha">
+        <div class="art"><svg viewBox="0 0 120 92"><rect x="4" y="6" width="112" height="80" rx="8" fill="#fff6e8" stroke="#dcb98a" stroke-width="2"/><path d="M6 10l54 42 54-42" fill="none" stroke="#dcb98a" stroke-width="3" stroke-linejoin="round"/><path d="M6 84l40-34M114 84L74 50" stroke="#ecd3ad" stroke-width="2"/><circle cx="60" cy="52" r="14" fill="url(#gr)"/><circle cx="60" cy="52" r="14" fill="none" stroke="#fff" stroke-opacity=".3"/><path d="M60 60l-7-6a4 4 0 0 1 7-4.4 4 4 0 0 1 7 4.4z" fill="#ffd6dd"/></svg></div>
+        <span>Cartinha</span>
+      </button>
+      <button id="bRing" class="item ring" aria-label="Caixinha trancada">
+        <div class="art"><div class="rbox">
+          <svg viewBox="0 0 120 110"><path d="M12 58h96v42a8 8 0 0 1-8 8H20a8 8 0 0 1-8-8z" fill="url(#vv)"/><path d="M12 58L22 18h76l10 40z" fill="#b02551"/><path d="M22 18h76l3 12H19z" fill="#d6416d"/><rect x="20" y="56" width="80" height="13" rx="6" fill="#4d0b22"/><circle cx="60" cy="46" r="13" fill="none" stroke="url(#gd)" stroke-width="5"/><path d="M60 21l9 10-9 10-9-10z" fill="#cdf5ff" stroke="#7fd3ea" stroke-width="1"/></svg></div>
+          <svg class="lock" viewBox="0 0 36 44"><path d="M10 20v-6a8 8 0 0 1 16 0v6" fill="none" stroke="#d8c07a" stroke-width="4.5" stroke-linecap="round"/><rect x="3" y="19" width="30" height="24" rx="6" fill="url(#gd)" stroke="#8a5a0a" stroke-width="1.2"/><rect x="6" y="22" width="24" height="5" rx="2.5" fill="#fff" opacity=".35"/><circle cx="18" cy="31" r="3.4" fill="#4a3300"/><rect x="16.7" y="32" width="2.6" height="7" rx="1" fill="#4a3300"/></svg>
+        </div>
+        <span>Caixinha</span><small>trancada</small>
+      </button>
+    </div>
+    <p id="toast" class="toast" aria-live="polite"></p>
+  </div>
+</div>
+
+<div id="letter" class="ov" role="dialog" aria-label="Cartinha">
+  <div class="paper">
+    <h3>Para você, totosa</h3>
+    <p style="--i:0">Se o Grinch, com um coração pequeno demais, subiu uma árvore inteira para chegar até a estrela, imagine o que eu faria por você. Eu subiria qualquer uma.</p>
+    <p style="--i:1">Você é a luz que faz tudo parecer Natal: o seu sorriso, o seu jeito, o carinho com que cuida de quem está perto. Você é inteligente, forte, linda de um jeito que não cabe em palavras, e tem um coração que cresce mais que três tamanhos.</p>
+    <p style="--i:2">Agradeço por você existir na minha vida. Agora respire fundo, deixe o dia ir embora e durma tranquila, porque você merece todo o descanso do mundo.</p>
+    <p style="--i:3">Eu poderia dizer o que você já sabe, mas hoje, em vez do óbvio, eu te digo: <b>PALAVRA SECRETA</b>.</p>
+    <p class="sign" style="--i:4">Boa noite, totosa. Sonhe com coisas lindas.</p>
+    <svg class="seal" viewBox="0 0 60 60"><circle cx="30" cy="30" r="26" fill="url(#gr)"/><circle cx="30" cy="30" r="21" fill="none" stroke="#fff" stroke-opacity=".3" stroke-width="2"/><path d="M30 42l-10-9a6 6 0 0 1 10-7 6 6 0 0 1 10 7z" fill="#ffd6dd"/></svg>
+    <button id="close" class="close">Fechar</button>
+  </div>
+</div>
+<canvas id="fx"></canvas>
+<script src="script.js"></script>
+</body>
+</html>
